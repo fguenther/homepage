@@ -118,6 +118,19 @@
   - novel
   abstract: Almost all linguistic expressions are ambiguous to some extent, and can be interpreted in various different ways. This is especially the case for novel expressions a speaker has never encountered before, in particular combined concepts expressed via compounds such as /gold student/ or /monkey ring/. Although previous studies have shown that word embeddings (meaning representations derived from text-based language models), can encode the interpretational diversity of such expressions, these previous studies have been limited to a small, rigid and high-level closed set of relational interpretations (e.g., \`student MADE OF gold', \`student ABOUT gold'). In contrast, the present study uses more ecologically-valid open-format interpretations provided by human participants, which are afterwards classified in a bottom-up manner in order to compute quantitative estimates of interpretational diversity. In an exploratory study on pre-existing data, we first investigate what measures derived from word embeddings capture interpretational diversity, with the vector norm of the embeddings emerging as the best predictor. In a subsequent high-powered confirmatory study, we then systematically select new items for maximal variation of this vector norm, and replicate the same pattern. This is the first study to show that text-based language models encode the unconstrained interpretational diversity of linguistic expressions, even within a single vector representation, and even for novel expressions that have never been observed in their training data.
 
+- id: kobylarz2026conceptual
+  status: preprint
+  year: 2026
+  authors:
+  - Kobylarz, B.
+  - Günther, F.
+  title: Conceptual Engineering as Informed by Distributional Semantic Models
+  venue: PhilArchive preprint
+  url: https://philarchive.org/rec/KOBCEA
+  topics:
+  - dsm
+  abstract: Conceptual engineering seeks to assess and deliberately modify the concepts through which speakers think, infer, and act. Yet persistent disagreement about the nature of concepts leaves open which forms of concept analysis can best inform such interventions, particularly as online communities develop distinctive patterns of concept use. We propose an empirically informed approach drawing on distributional semantic models (DSMs), which represent the relational organization of linguistic-conceptual practices within speaker communities. A model trained on community discourse is treated as an idealization of those practices rather than a direct measure of any individual’s conceptual repertoire. Using Reddit corpora, we illustrate two complementary operations. Folding-in models how augmenting a linguistic environment can reorganize semantic neighborhoods, generating hypotheses about conceptual change through sustained exposure and linguistic accommodation. Vector addition combines resources already present in a community’s discourse to construct candidate concepts whose semantic relations can be inspected and evaluated. Through the candidate concept “grievity,” we further show how these relations can inform the construction of possible inferences and statements within the community’s conceptual repertoire. These simulations do not by themselves establish individual conceptual change or successful community uptake; those outcomes require further empirical testing. We argue that DSMs can nevertheless inform the description, assessment, and improvement of conceptual interventions by allowing conceptual engineers to explore possible changes in conceptual and inferential relations before implementation.
+
 - id: leivada2024multi
   status: preprint
   year: 2026
