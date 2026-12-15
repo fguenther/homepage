@@ -8,11 +8,14 @@ cv_button: true
 timeline:
   - heading: Academic career
     items:
-      - when: since 10/2025
+      - when: since 10/2026
+        title: Emmy-Noether Junior Research Group Leader "Computational Modelling"
+        text: Department of Psychology, Humboldt-Universität zu Berlin, Germany
+      - when: 10/2025 – 09/2026
         title: Guest Professor "Psychological Research Methods"
         text: Department of Psychology, Humboldt-Universität zu Berlin, Germany
       - when: 12/2021 – 09/2025
-        title: Emmy-Noether Junior Research Group Leader "Computational Modelling" (paused)
+        title: Emmy-Noether Junior Research Group Leader "Computational Modelling"
         text: Department of Psychology, Humboldt-Universität zu Berlin, Germany
       - when: 03/2020 – 11/2021
         title: Postdoctoral Researcher
