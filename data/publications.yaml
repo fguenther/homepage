@@ -77,6 +77,30 @@
   - llm
   abstract: 'Computational models of semantic representations have long assumed and produced a single static representation for each word type, ignoring the influence of linguistic context on semantic representations. Recent Large Language Models (LLMs) introduced in Natural Language Processing, however, learn token-level contextualised representations, holding promise to study how semantic representations change in different contexts. In this study we probe type- and token-level representations learned using a prominent example of such models, Bidirectional Encoder Representations from Transformers (BERT), for their ability to i) explain semantic effects found for isolated words (semantic relatedness and similarity ratings, lexical decision, and semantic priming), but critically also to ii) exhibit systematic interactions between lexical semantics and context, and iii) explain meaning modulations in context. Across a wide range of empirical studies on each of these topics, we show that BERT representations satisfy two desiderata for psychologically valid semantic representations: i) they have a stable semantic core which allows people to interpret words in isolation and prevents words to be used arbitrarily and ii) they interact with sentence context in systematic ways, with representations shifting as a function of their semantic core and the context. This demonstrates that a single, comprehensive model which simultaneously learns abstract, type-level prototype representations as well as mechanisms of how these interact with context can explain both isolated word effects and context-dependent variations. Notably, these variations are not limited to discrete word senses, eschewing a strict dichotomy between exemplar and prototype models and re-framing traditional notions of polysemy.'
 
+- id: gagl2026consensus
+  status: preprint
+  year: 2026
+  authors:
+  - Gagl, B.
+  - Schmalz, X.
+  - Brimmers, K.
+  - Schroeder, S.
+  - Rüsseler, J.
+  - Günther, F.
+  - …
+  - Hasenäcker, J.
+  title: Consensus-based TRansparent, sUStainable, and Transferable (TRUST) best-practice guidelines for visual word recognition research
+  venue: PsyArXiv preprint
+  doi: 10.31234/osf.io/wjsk9_v3
+  url: https://osf.io/preprints/psyarxiv/wjsk9_v3
+  pdf: https://osf.io/preprints/psyarxiv/wjsk9_v3
+  extra_links:
+  - label: Living guidelines
+    url: https://trust-guidelines-v01.readthedocs.io
+  topics:
+  - methods
+  abstract: Reading is a fundamental life skill, and at its basis is the ability to process single words. Researchers often study single-word processing using lexical decision tasks. However, most research is conducted in a single language by separate research groups, limiting comparability, replicability, and generalizability. In addition, best-practice knowledge is often only transmitted informally within labs, leading to heterogeneity and reduced reproducibility across labs. Here, we, the TRUST Consortium, established a consensus-based research guideline for current best practices in psycholinguistic reading research by integrating expert knowledge. We used German as a case study and formulated guidelines for visual lexical decision experiments. We reached consortium-level consensus through multiple feedback circles and quantified agreement using importance ratings. The guidelines are openly available as a living guideline document on a webpage (trust-guidelines-v01.readthedocs.io), with git-versioning infrastructure that makes changes transparent and enables discussion. To validate the guidelines, we implemented the German Lexicon Project, providing an empirical feedback loop to test our suggestions. The living, open nature of the guidelines invites broader community feedback. It also enables future extension to other languages, groups (e.g., dyslexics), and methods (e.g., brain imaging), as it is openly available and includes instructions for hosting an adapted version at no cost. Thus, we provide a document intended to raise research standards in reading research worldwide, as a service to the community, potentially increasing replication rates and generalizability of relevant effects and phenomena.
+
 - id: guenther2026free
   status: preprint
   year: 2026
